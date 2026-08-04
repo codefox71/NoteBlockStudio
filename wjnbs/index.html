@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wjnbs</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Wjnbs</h1>
+      <p>A lightweight browser-native Note Block Studio implementation.</p>
+    </header>
+
+    <section class="controls">
+      <label class="file-load">
+        <span>Open NBS or MIDI file</span>
+        <input id="fileInput" type="file" accept=".nbs,.mid,.midi" />
+      </label>
+      <button id="playButton" disabled>Play song</button>
+      <button id="exportButton" disabled>Export NBS</button>
+    </section>
+
+    <section id="metadata" class="panel hidden">
+      <h2>Song metadata</h2>
+      <dl>
+        <div><dt>Title</dt><dd id="metaTitle"></dd></div>
+        <div><dt>Author</dt><dd id="metaAuthor"></dd></div>
+        <div><dt>Description</dt><dd id="metaDescription"></dd></div>
+        <div><dt>Tempo</dt><dd id="metaTempo"></dd></div>
+        <div><dt>Length</dt><dd id="metaLength"></dd></div>
+        <div><dt>Layers</dt><dd id="metaLayers"></dd></div>
+        <div><dt>Note count</dt><dd id="metaNotes"></dd></div>
+      </dl>
+    </section>
+
+    <section id="layers" class="panel hidden">
+      <h2>Layers</h2>
+      <div id="layerList" class="layer-list"></div>
+    </section>
+
+    <section id="noteGrid" class="panel hidden">
+      <h2>First ticks preview</h2>
+      <div id="previewGrid" class="preview-grid"></div>
+    </section>
+
+    <section id="log" class="panel hidden">
+      <h2>Debug output</h2>
+      <pre id="logOutput"></pre>
+    </section>
+  </main>
+
+  <script src="wjnbs.js"></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
